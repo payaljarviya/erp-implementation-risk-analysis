@@ -1,6 +1,10 @@
 # ERP Implementation Risk Analysis — Revlon SAP Failure
 
-In 2019, Revlon's SAP S/4HANA go-live caused a supply chain collapse so severe the company cited it in SEC filings as a direct contributor to a $64M revenue shortfall in a single quarter. Total implementation cost overruns and losses exceeded $130M. The project had passed every internal milestone. It went live on schedule. And then it broke.
+In February 2018, Revlon rolled out a new SAP ERP system across a large part of its North American business. The go-live disrupted manufacturing at its Oxford, North Carolina plant badly enough that the company could not fill orders, and shareholders sued. The project had passed every internal milestone. It went live on schedule. And then it broke.
+
+**On the figures.** Revlon's CFO attributed roughly **$54M** of direct cost in 2018 to remediating the disruption, and said operating cash spending ran about **$32M** higher than in 2017. The shareholder lawsuits cite roughly **$64M** of net sales Revlon could not fulfil, and about **$53.6M** of incremental charges to restore customer service levels. Those figures describe overlapping money and should not be added together.
+
+An earlier version of this README dated the go-live to 2019, attributed the $64M to Q3 2019, and put total impact above $130M. None of that holds up against the sources listed at the end, so it is corrected here. The product is recorded as SAP ERP rather than S/4HANA, because the sources I can find do not name the specific product.
 
 This case study is a root cause analysis of what went wrong — written from four years inside live PeopleSoft FSCM environments, where I saw the same failure patterns in smaller form on a regular basis.
 
@@ -22,8 +26,8 @@ The analysis uses the SCQA (Situation, Complication, Question, Answer) structure
 
 | Component | Summary |
 |-----------|---------|
-| **Situation** | Revlon undertook SAP S/4HANA implementation to modernise supply chain operations across its manufacturing and distribution network |
-| **Complication** | The go-live caused an order management system failure that blocked order processing for weeks, resulting in $64M Q3 2019 revenue shortfall and $130M+ total impact |
+| **Situation** | Revlon undertook an SAP ERP implementation to modernise supply chain operations across its manufacturing and distribution network |
+| **Complication** | The February 2018 go-live disrupted order fulfilment at the Oxford plant for an extended period. The lawsuits cite roughly $64M of net sales that could not be fulfilled; the CFO put direct remediation cost at about $54M for 2018 |
 | **Question** | What were the root causes, and what implementation controls would have prevented or contained the failure? |
 | **Answer** | Data migration governance failures + inadequate integration testing + insufficient hypercare resourcing. All three were preventable with standard implementation risk controls. |
 
@@ -57,3 +61,10 @@ README.md
 *Payal Jarviya | MBA Candidate, SKK GSB Seoul | Former IT Analyst, NTT DATA North America*
 
 *Four years of PeopleSoft FSCM consulting across Fortune 500 environments.*
+
+---
+
+## Sources
+
+- [Revlon shareholder suit and SAP disruption, Computer Weekly](https://www.computerweekly.com/news/252464278/SAP-disruption-leads-to-Revlon-class-action-lawsuit)
+- [Case study: how Revlon got sued by its own shareholders, Henrico Dolfing](https://www.henricodolfing.ch/en/case-study-6-how-revlon-got-sued-by-its-own-shareholders-because-of-a-failed-sap-implementation/)
